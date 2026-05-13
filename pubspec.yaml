@@ -1,0 +1,28 @@
+name: space_news_app
+description: "Space News App - Latihan Responsi PAM"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  get: ^4.6.6
+  sqflite: ^2.3.3
+  shared_preferences: ^2.2.3
+  http: ^1.2.1
+  url_launcher: ^6.2.6
+  cached_network_image: ^3.3.1
+  path: ^1.9.0
+  intl: ^0.19.0
+  shimmer: ^3.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
